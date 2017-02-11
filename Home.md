@@ -1,1 +1,1 @@
-Time spent in pomodoros: 5
+Time spent in pomodoros: 6
